@@ -3,10 +3,30 @@ build/
 DerivedData/
 *.xcuserdata
 *.xcworkspace
+xcuserdata/
 
 # SPM
 .packages/
 .build/
+Package.resolved
 
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# CocoaPods
+Pods/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+
+# Provisioning
+*.mobileprovision
+*.provisionprofile
+
+# Keys/secrets
+*.p12
+*.cer
