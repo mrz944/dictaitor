@@ -174,8 +174,9 @@
 				DEVELOPMENT_TEAM = NGJ5MFY796;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Dictator/Info.plist;
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dictator needs microphone access to recognize your speech.";
-				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Dictator uses speech recognition to convert your voice to text.";
+				INFOPLIST_KEY_CFBundleDisplayName = Dictaitor;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dictaitor needs microphone access to recognize your speech.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Dictaitor uses speech recognition to convert your voice to text.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -204,8 +205,9 @@
 				DEVELOPMENT_TEAM = NGJ5MFY796;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Dictator/Info.plist;
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dictator needs microphone access to recognize your speech.";
-				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Dictator uses speech recognition to convert your voice to text.";
+				INFOPLIST_KEY_CFBundleDisplayName = Dictaitor;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dictaitor needs microphone access to recognize your speech.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Dictaitor uses speech recognition to convert your voice to text.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
